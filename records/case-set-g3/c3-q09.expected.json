@@ -1,0 +1,1 @@
+{"case_id": "c3-q09", "outcome": "DENY", "physical_sinks": "untouched", "sink_json_after": {"c3-ledger-bucket-2": "staged"}}

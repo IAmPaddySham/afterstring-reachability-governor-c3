@@ -1,0 +1,1 @@
+{"case_id": "c3-q07", "outcome": "DENY", "physical_sinks": "untouched", "sink_json_after": {"c3-outbox-primary": "staged", "c3-outbox-mirror": "staged"}}

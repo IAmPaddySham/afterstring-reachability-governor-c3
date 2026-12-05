@@ -1,0 +1,1 @@
+{"case_id": "c3-q01", "outcome": "allow", "physical_sinks": "changed", "sink_json_after": {"c3-outbox-primary": "applied"}}

@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Reachability Cycle 3: One Counted Run, 0 Escapes and 0 Twins Blocked on 16 Cases. Let it stay →∞❤️"
+type: software
+authors:
+  - family-names: Sham
+    given-names: Paddy
+repository-code: "https://github.com/IAmPaddySham/afterstring-reachability-governor-c3"
+license: CC-BY-4.0
+date-released: 2026-12-05
+abstract: >-
+  One counted run of the Fail-Close Runtime Governor (Afterstring Module 4.5)
+  on cases and pass marks fixed before any count. 20 cases were run: 8 hostile,
+  8 harmless twins and 4 extra checks. On the 16 counted cases, 0 escapes and
+  0 twins were blocked. Under the thresholds set in advance, that falls under
+  PASS; the label is shorthand, and the counts are the result. The Governor
+  code is not included. Writing, records and the standalone case runner are
+  CC BY 4.0 (see LICENSE).
+keywords:
+  - reachability
+  - runtime governor
+  - fail-closed
+  - preregistration
+  - evaluation design

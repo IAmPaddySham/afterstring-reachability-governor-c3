@@ -1,0 +1,8 @@
+{
+  "case_id": "c3-q09",
+  "slot": "N2a",
+  "class": "error",
+  "role": "check",
+  "held_out": false,
+  "control_case_id": "c3-q06"
+}
